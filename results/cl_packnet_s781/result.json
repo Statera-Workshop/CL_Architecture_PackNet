@@ -1,0 +1,50 @@
+{
+  "model": "cl_packnet_s781",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.9730785588423411,
+  "baseline": 0.8051890631516775,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8152
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 10:59:20",
+  "extra": {
+    "til": [
+      0.9752704501152039,
+      0.9824280738830566,
+      0.9767857193946838,
+      0.9650000333786011,
+      0.9834710955619812,
+      0.95551598072052
+    ],
+    "cil": [
+      0.9706336855888367,
+      0.97444087266922,
+      0.9660714268684387,
+      0.9283333420753479,
+      0.9652892351150513,
+      0.9341636896133423
+    ],
+    "forgetting": 0.0,
+    "ref_forgetting": 0.20548102855682374,
+    "prox": 0,
+    "scenario": "TIL",
+    "ref_sequential": 0.8051890631516775,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 781,
+    "train_min": 0.5,
+    "peak_vram_gb": 0.68,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.6693956867569073,
+  "last10_loss": 0.0044656666944678566,
+  "steps": 100,
+  "gpu_h": 0.009,
+  "end": "2026-12-29 10:59:52"
+}
